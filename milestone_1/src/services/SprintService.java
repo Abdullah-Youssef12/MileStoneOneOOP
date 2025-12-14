@@ -8,12 +8,7 @@ import java.time.LocalDate;
 
 public class SprintService {
 
-    // Add a task, bug, story, or epic to the sprint
-    public boolean addItemToSprint(Issue item, Sprint sprint) {
-        sprint.getItems().add(item);
-        SprintDAO.save(sprint); // update sprint in storage
-        return true;
-    }
+    
 
     // Check if sprint is active today
     public boolean isSprintActive(Sprint sprint) {
