@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e4a4430c-8553-4faa-996b-47129c7c0f06" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/build.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/settings.gradle.kts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../GUIpractice/src/main/java/org/example/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02/Lab02.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02n/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02n/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02n/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02n/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02n/Lab02n.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab02n/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab03/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab03/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab03/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab03/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab03/Lab03.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab03/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab03/src/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab04/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab04/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab04/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab04/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab04/Lab04.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab04/src/Course.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab04/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lab04/src/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/.idea/IntelliLang.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/Learning.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/src/IntelliJ/Rectangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Learning/src/car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/chapter09.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/src/Count.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/src/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/src/TV.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/src/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chapter09/src/p1/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/milestone_1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/DAO/BugDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/DAO/EpicDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/DAO/SprintDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/DAO/StoryDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/DAO/TaskDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/DAO/UserDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/database/Database.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/common/Commentable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/common/Identifiable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/common/Labelable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/common/Linkable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/common/Prioritizable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/Bug.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/Epic.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/Issue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/IssueLink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/IssueLinkType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/IssueStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/IssueType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/Priority.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/Story.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/issues/Task.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/project/Component.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/project/Project.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/sprint/Sprint.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/users/Developer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/users/QAEngineer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/users/ScrumMaster.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/users/Stakeholder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/users/TechnicalStaff.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/entities/users/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/managers/IssueManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/managers/ProjectManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/managers/UserManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/services/AccessService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/services/BacklogService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/services/IssueCreationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/services/IssueSearchService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/services/SprintService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../milestone_1 - Copy/src/services/TaskService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/milestone_1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/DAO/BugDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/DAO/EpicDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/DAO/SprintDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/DAO/StoryDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/DAO/TaskDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/DAO/UserDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/database/Database.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/common/Commentable.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/common/Identifiable.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/common/Labelable.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/common/Linkable.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/common/Prioritizable.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/Bug.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/Epic.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/Issue.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/IssueLink.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/IssueLinkType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/IssueStatus.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/IssueType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/Priority.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/Story.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/issues/Task.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/project/Component.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/project/Project.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/sprint/Sprint.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/users/Developer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/users/QAEngineer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/users/ScrumMaster.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/users/Stakeholder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/users/TechnicalStaff.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/entities/users/User.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/managers/IssueManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/managers/ProjectManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/managers/UserManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/services/AccessService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/services/BacklogService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/services/IssueCreationService$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/services/IssueCreationService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/services/IssueSearchService$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/services/IssueSearchService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/services/SprintService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/milestone_1/services/TaskService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAO/BugDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAO/EpicDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAO/SprintDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAO/StoryDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAO/TaskDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DAO/UserDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/database/Database.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/common/Commentable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/common/Identifiable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/common/Labelable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/common/Linkable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/common/Prioritizable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/Bug.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/Epic.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/Issue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/IssueLink.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/IssueLinkType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/IssueStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/IssueType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/Priority.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/Story.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/issues/Task.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/project/Component.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/project/Project.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/sprint/Sprint.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/users/Developer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/users/QAEngineer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/users/ScrumMaster.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/users/Stakeholder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/users/TechnicalStaff.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entities/users/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/managers/IssueManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/managers/ProjectManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/managers/UserManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/AccessService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/BacklogService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/IssueCreationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/IssueSearchService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/SprintService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/TaskService.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Abdullah-Youssef12"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Abdullah-Youssef12/OOP_Founadtions.git",
+    "accountId": "364d545b-1f5b-4c2c-a086-9cd1126cb914"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="36IcW1m9oGKs4STVXvMlTRPh37k" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "F:/IntelliJ/Projects/milestone_1/src/Main.java",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26199.169" />
+        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-IU-252.26199.169" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e4a4430c-8553-4faa-996b-47129c7c0f06" name="Changes" comment="" />
+      <created>1764697558259</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764697558259</updated>
+      <workItem from="1764697559718" duration="5753000" />
+      <workItem from="1765536826279" duration="16160000" />
+      <workItem from="1765565937256" duration="1625000" />
+      <workItem from="1765567675445" duration="5000" />
+      <workItem from="1765699981441" duration="1078000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+              <option name="FILTERS">
+                <map>
+                  <entry key="text">
+                    <value>
+                      <list>
+                        <option value="initial commit" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
