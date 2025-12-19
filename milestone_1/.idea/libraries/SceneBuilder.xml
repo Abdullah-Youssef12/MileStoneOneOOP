@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="SceneBuilder">
+    <CLASSES>
+      <root url="file://$USER_HOME$/AppData/Local/SceneBuilder" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <excluded>
+      <root url="file://$APPLICATION_HOME_DIR$/javafx-sdk-25.0.1" />
+    </excluded>
+  </library>
+</component>
